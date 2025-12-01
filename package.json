@@ -1,0 +1,16 @@
+{
+  "name": "tp7-mongodb",
+  "version": "1.0.0",
+  "description": "Ce TP a pour objectif de créer une petite API REST permettant de gérer une liste de tâches (*tasks*) en utilisant **Node.js**, **Express**, et une base de données interne en mémoire (tableau JSON).",
+  "main": "exercices.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
